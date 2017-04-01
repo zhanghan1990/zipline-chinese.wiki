@@ -61,10 +61,15 @@ input_data = load_data(
     end="2016-01-16"
 )
 ````
-stockList 为股票池，类型为List，start是回测起始时间，end是回测结束时间
-几个特殊的stockList列表：
+stockList 为股票池，类型为List，start是回测起始时间，end是回测结束时间, 其中几个特殊的stockList列表：
 
 + 'hz300'：沪深300
 + 'zz500': 中证500
 + 'sz50': 上证50
 + 'all': 所有股票
+
+
+
+- initialize(context),策略初始化函数，可以初始化一些变量，滑点和手续费模型需要在本函数中设置
+
+- handle_data(context, data) 为策略执行函数，当前系统只支持日级别测试，因此本函数每天执行一次，执行时间为开盘时间,context为策略上下文，在context中可以定义
