@@ -1,7 +1,6 @@
-# zipline A 股文档
-## 开始写策略
+# 开始写策略
 
-### 先写一个简单而完整的策略
+## 先写一个简单而完整的策略
 
 ```
 import pandas as pd
@@ -52,7 +51,7 @@ results = algo.run(input_data)
 analyze(results=results)
 ```
 
-用户需要实现的几个函数：
+### 用户需要实现的几个函数：
 - load_data(stockList,start,end)
 ```
 input_data = load_data(
@@ -63,11 +62,12 @@ input_data = load_data(
 ````
 stockList 为股票池，类型为List，start是回测起始时间，end是回测结束时间, 其中几个特殊的stockList列表：
 
+```
 + 'hz300'：沪深300
 + 'zz500': 中证500
 + 'sz50': 上证50
 + 'all': 所有股票
-
+```
 
 
 - initialize(context),策略初始化函数，可以初始化一些变量，滑点和手续费模型需要在本函数中设置
