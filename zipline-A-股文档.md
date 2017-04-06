@@ -154,4 +154,4 @@ stockList 为股票池，类型为List，start是回测起始时间，end是回�
 399304：中证中盘200
 399304：中证小盘500
 ```
-- history(5,'1d','close'):获取最近5天的收盘价，返回值为
+- history(5,'1d','close'):获取最近5天的收盘价，返回值为 dataframe. closeprice[sid(stock)][-1] 获取今天收盘价，closeprice[sid(stock)][-2] 获取昨天收盘价，closeprice[sid(stock)][-2] 获取前天收盘价，依次类推
