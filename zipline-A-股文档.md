@@ -89,7 +89,7 @@ stockList 为股票池，类型为List，start是回测起始时间，end是回�
 - initialize(context),策略初始化函数，可以初始化一些变量，滑点和手续费模型需要在本函数中设置
 
 - handle_data(context, data) 为策略执行函数，当前系统只支持日级别测试，因此本函数每天执行一次，执行时间为开盘时间,context为策略上下文，在context中可以定义
-- TradingAlgorithm(initialize=func, handle_data=func,capital_base=10000,benchmark='399004'), capital_base为起始本金，benchmark为基准收益，当前benchmark支持以下：
+- TradingAlgorithm(initialize=func, handle_data=func,capital_base=10000,benchmark='399004'), capital_base为起始本金，benchmark为基准收益，当前benchmark 支持指数如下：
 ```
 000001: 上证指数
 000300：沪深300
@@ -143,8 +143,17 @@ stockList 为股票池，类型为List，start是回测起始时间，end是回�
 399002：深圳A股
 399003：深圳B股
 399004：深证100
-399004：深证100
-399004：深证100
-399004：深证100
-
+399005：中小板指数
+399006：创业板指数
+399007：中小价格指数
+399008：中小300
+399009：深圳200
+399010：深证700
+399011：深证1000
+399012：创业板300
+399015：深证中小创新指数
+399300：深圳 HS300
+399303：中证 100
+399304：中证中盘200
+399304：中证小盘500
 ```
