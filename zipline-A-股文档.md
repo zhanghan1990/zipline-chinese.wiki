@@ -13,9 +13,6 @@ from pylab import *
 mpl.rcParams['font.sans-serif'] = ['SimHei']
 mpl.rcParams['axes.unicode_minus'] = False
 
-
-
-# loading the data
 input_data = load_data(
     stockList=['002057'],
     start="2015-11-04",
@@ -157,3 +154,4 @@ stockList 为股票池，类型为List，start是回测起始时间，end是回�
 399304：中证中盘200
 399304：中证小盘500
 ```
+- history(5,'1d','close'):获取最近5天的收盘价，返回值为
